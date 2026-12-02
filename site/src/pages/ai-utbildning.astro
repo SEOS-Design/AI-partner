@@ -19,35 +19,31 @@ import Arrow from '../components/Arrow.astro';
 import * as Copy from '../content/sv/sidor/ai-utbildning.md';
 import { canonicalUrl, faqPage, ORG_ID } from '../lib/site';
 
-const TITLE = 'AI-utbildning för företag – föreläsning och workshop hos er';
+const TITLE = 'AI-utbildning för företag – föreläsning och workshop';
 const DESCRIPTION =
-  'AI-utbildning för företag: föreläsning, workshop och Copilot- och ChatGPT-utbildning utifrån era egna arbetsuppgifter. Första föreläsningen är kostnadsfri.';
+  'AI-utbildning för företag: föreläsning, workshop och utbildning i Copilot och ChatGPT, utifrån era arbetsuppgifter. Första föreläsningen är kostnadsfri.';
 
 // Frågorna är byggda för att citeras i AI-svar: självständiga, kompletta svar.
 const FAQS = [
   {
     q: 'Hur lång är en AI-föreläsning?',
-    a: 'En AI-föreläsning är en till två timmar lång. Det räcker för att ge ledning och medarbetare en gemensam grund. Träning på egna arbetsuppgifter sker i en workshop, som tar en halv till en hel dag per team.',
-  },
-  {
-    q: 'Vad kostar en AI-föreläsning för företag?',
-    a: 'Den första föreläsningen hos AI Partner är kostnadsfri. Workshops och löpande utbildning offereras efter behov, utan prislista, eftersom omfattningen beror på hur många team som ska utbildas och hur mycket som anpassas efter era arbetsuppgifter.',
+    a: 'En AI-föreläsning hos AI Partner är en till två timmar lång. Det räcker för att ge ledning och medarbetare en gemensam bild. En workshop, där deltagarna tränar på sina arbetsuppgifter, tar en halv till en hel dag per team.',
   },
   {
     q: 'Vad är skillnaden mellan en AI-föreläsning och en AI-workshop?',
-    a: 'En föreläsning ger kunskap och en gemensam bild: deltagarna lyssnar och ställer frågor. I en workshop arbetar deltagarna själva med sina egna arbetsuppgifter och lämnar rummet med arbetssätt de kan använda direkt.',
+    a: 'I en föreläsning lyssnar deltagarna och ställer frågor, och får kunskap om vad AI klarar och inte klarar. I en workshop arbetar deltagarna med sina egna arbetsuppgifter och övar på arbetssätt som de kan fortsätta använda efteråt.',
   },
   {
     q: 'Passar föreläsningen ledningsgruppen eller hela företaget?',
-    a: 'Båda. För en ledningsgrupp ligger tyngden på beslut: var AI lönar sig, vilka risker som finns och vad reglerna kräver. För hela företaget ligger tyngden på vardagen: vad verktygen klarar, hur svaren granskas och vilka uppgifter som inte ska delas. Säg vilka som deltar när ni bokar, så anpassar vi innehållet.',
-  },
-  {
-    q: 'Håller ni AI-utbildning digitalt?',
-    a: 'Ja. Föreläsningar håller vi digitalt för företag i hela Sverige och på plats i Stockholmsområdet. Workshops håller vi helst på plats, eftersom deltagarna arbetar med egna uppgifter och behöver hjälp under tiden.',
+    a: 'Båda. För en ledningsgrupp ligger tyngden på beslut, som var AI lönar sig, vilka risker som finns och vad reglerna kräver. För hela företaget handlar den mer om vardagen, till exempel vad verktygen klarar och vad som inte ska delas med dem. Berätta när ni bokar vilka som ska delta, så anpassar vi innehållet.',
   },
   {
     q: 'Vad behöver vi förbereda inför en AI-föreläsning?',
-    a: 'Inför en föreläsning behöver vi veta vilka som deltar, vilka AI-verktyg ni använder i dag och vilka arbetsuppgifter som tar mest tid. Inför en workshop väljer vi tillsammans ut verkliga arbetsuppgifter per team att träna på.',
+    a: 'Inför en föreläsning behöver vi veta vilka som deltar, vilka AI-verktyg ni använder i dag och vilka arbetsuppgifter som tar mest tid. Inför en workshop väljer vi tillsammans ut verkliga arbetsuppgifter för varje team att träna på.',
+  },
+  {
+    q: 'Hur bokar vi en AI-föreläsning?',
+    a: 'Skriv till oss via kontaktsidan och berätta kort om företaget och vilka som ska delta. Vi återkommer med förslag på upplägg och tid. Den första föreläsningen är kostnadsfri.',
   },
 ];
 
@@ -75,7 +71,7 @@ const toc = Copy.getHeadings().filter((h) => h.depth === 2);
 >
   <ServicesHero
     title="AI-utbildning för företag"
-    lead="Boka en AI-föreläsning, en workshop eller löpande utbildning som utgår från era egna arbetsuppgifter. Föreläsaren kommer från teamet som bygger AI-agenter och automationer åt företag, och den första föreläsningen är kostnadsfri."
+    lead="Boka en AI-föreläsning, en workshop eller löpande utbildning som utgår från era arbetsuppgifter. Föreläsaren kommer från teamet som bygger AI-agenter och automationer. Den första föreläsningen är kostnadsfri."
   />
 
   <main class="lp">
@@ -96,7 +92,7 @@ const toc = Copy.getHeadings().filter((h) => h.depth === 2);
           )}
           <div class="lp__cta">
             <p class="lp__aside-h">Börja med en kostnadsfri föreläsning</p>
-            <p>Vi håller den första föreläsningen utan kostnad, hos er eller digitalt, och utgår från er verksamhet.</p>
+            <p>Vi håller den första föreläsningen utan kostnad, på plats i Stockholmsområdet eller digitalt.</p>
             <a class="btn btn-glass" href="/kontakt">Boka föreläsning <Arrow class="arrow" /></a>
           </div>
         </aside>

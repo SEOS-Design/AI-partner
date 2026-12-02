@@ -9,6 +9,7 @@ group: verktyg
 guide: ai-assistent
 related: [copilot, token]
 publishedAt: 2026-11-13
+updatedAt: 2026-12-02
 ---
 
 ## Vad används namnet Gemini till?
@@ -20,6 +21,16 @@ Google använder namnet för tre saker som hänger ihop.
 - **Gemini i Google Workspace.** Assistenten är [inbyggd i kontorsapparna](https://workspace.google.com/intl/sv/solutions/ai/), bland annat Gmail, Dokument, Kalkylark, Meet och Drive. Där sammanfattar den mejltrådar, skriver utkast och för mötesanteckningar.
 
 Hur mycket text en modell kan ta emot åt gången, och vad en förfrågan via API kostar, räknas i tokens.
+
+## Vad är Gemini på mobilen?
+
+Gemini på mobilen är Googles AI-assistent i appform, och på Android-telefoner tar den över efter Google Assistent som telefonens inbyggda assistent. På [vissa Android-enheter är Gemini förvald som standardassistent](https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid) och öppnas till exempel med ett långt tryck på av/på-knappen.
+
+Google meddelade att [Google Assistent på mobilen skulle avvecklas från den 3 september 2026](https://support.google.com/assistant/thread/457649886?hl=en) och ersättas av Gemini som röstassistent på Android. I december 2026 skriver Google att det [inte längre går att byta tillbaka till Google Assistent](https://support.google.com/gemini/answer/16938321?hl=sv#no_assistant) på telefoner och surfplattor.
+
+Gemini går däremot att begränsa. Enligt Googles hjälpsida kan man [stänga av ”Hey Google” och ta bort Gemini från av/på-knappen](https://support.google.com/gemini/answer/16938321?hl=sv#change_activate_gemini) och [välja en annan assistentapp eller ingen alls](https://support.google.com/gemini/answer/16938321?hl=sv#change_or_remove_default_asistant). Appen kan också [avinstalleras](https://support.google.com/gemini/answer/16938321?hl=sv#delete_gemini_mobile_app), men det ändrar inte telefonens standardassistent.
+
+På iPhone och iPad finns Gemini som [en egen app](https://support.google.com/gemini/answer/14554984?hl=sv&co=GENIE.Platform%3DiOS).
 
 ## Vad skiljer privat- och företagsversionen i datahantering?
 

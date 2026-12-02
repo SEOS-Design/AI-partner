@@ -12,7 +12,9 @@
 // ett i taget EN gång när bandet scrollas in (bandets enda rörelse); reduced motion /
 // utan JS = tända direkt.
 //
-// KÄLLDISCIPLIN: verifierade mot primärkälla 2026-10-14. Formuleringsvakter som MÅSTE
+// KÄLLDISCIPLIN: verifierade mot primärkälla 2026-10-14; siffra 1 och 3 uppdaterade
+// 2026-12-02 till SCB:s It-användning i företag 2026 (samma tal och källor som guiden
+// /kunskapsbank/ai-for-smaforetag, verifierade 2026-11-12). Formuleringsvakter som MÅSTE
 // stå kvar: "10–49 anställda" (SCB:s population börjar vid 10 anställda — 0–9 ingår
 // inte), "av svenskarna" (befolkningen 16+, inte de anställda), "som övervägt AI utan
 // att börja" (gruppen siffran avser). Årtal i källraderna.
@@ -23,11 +25,11 @@
 
 const STATS = [
   {
-    value: 69.2, // 100 − 30,8 % (små företag 10–49 anställda som använder AI, 2025)
-    num: '7 av 10',
-    claim: 'svenska företag med 10–49 anställda använder ännu inte AI.',
-    href: 'https://www.scb.se/pressmeddelande/storre-foretag-anvander-ai-mer/',
-    source: 'SCB, 2025',
+    value: 55, // 100 − 45 % (företag med 10–49 anställda som använder AI, 2026; statistiknyheten)
+    num: '55 %',
+    claim: 'av svenska företag med 10–49 anställda använder ännu inte AI.',
+    href: 'https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/det-digitala-samhallet/it-anvandning-i-foretag/pong/statistiknyhet/it-anvandning-i-foretag-2026/',
+    source: 'SCB, 2026',
   },
   {
     value: 18, // generativ AI för arbetsrelaterade ändamål, senaste 3 mån, 16+ år, 2025
@@ -37,11 +39,11 @@ const STATS = [
     source: 'SCB, 2025',
   },
   {
-    value: 74.7, // hinder "saknas relevant expertis", företag som övervägt AI, 2025
-    num: '3 av 4',
-    claim: 'företag som övervägt AI utan att börja anger brist på expertis som hinder.',
-    href: 'https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/det-digitala-samhallet/it-anvandning-i-foretag/pong/statistiknyhet/it-anvandning-i-foretag-2025/',
-    source: 'SCB, 2025',
+    value: 62, // hinder "saknas relevant expertis", företag (10+ anst.) som övervägt AI men avstått, 2026
+    num: '62 %',
+    claim: 'av företagen som övervägt AI utan att börja anger brist på expertis som hinder.',
+    href: 'https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NV__NV0116__NV0116M/AiTeknAvstattSNI2025/',
+    source: 'SCB, 2026',
   },
 ];
 

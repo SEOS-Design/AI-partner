@@ -1,14 +1,15 @@
 ---
 term: "OCR"
 former: ["textigenkänning", "optisk teckenläsning"]
-title: "Vad är OCR? Så fungerar optisk textigenkänning"
-description: "OCR är teknik som läser av text i bilder och inskannade dokument. Så fungerar textigenkänning, och så skiljer den sig från OCR-numret på en faktura."
+title: "Vad är OCR? Optisk teckenläsning och textigenkänning förklarad"
+description: "OCR, optisk teckenläsning, läser av text i bilder och inskannade dokument. Så fungerar tekniken, och så skiljer den sig från OCR-numret på en faktura."
 h1: "Vad är OCR?"
-definition: "OCR är teknik som omvandlar text i bilder och inskannade dokument till text som en dator kan söka i, kopiera och bearbeta. Förkortningen står för optical character recognition."
+definition: "OCR, optisk teckenläsning, är teknik som omvandlar text i bilder och inskannade dokument till text som en dator kan söka i och bearbeta. Förkortningen står för optical character recognition."
 group: automation
 guide: vad-ar-rpa
 related: [datorseende, automatisering]
 publishedAt: 2026-11-13
+updatedAt: 2026-12-02
 ---
 
 ## Hur fungerar OCR?

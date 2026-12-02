@@ -1,0 +1,248 @@
+---
+// /ai-utbildning – landningssidan för AI-utbildning, föreläsning och workshop (2026-12-02).
+// Bakgrund: GSC-uppföljningen 2/12 – guiden /kunskapsbank/ai-utbildning-foretag backade
+// från plats 22,5 till 28,7 på utbildningsfrågorna och det fanns ingen sida som säljer
+// utbildningen. Sökord (Ahrefs SE 2/12): ai utbildning 700, ai kurs 300, föreläsare ai 150,
+// copilot utbildning 90, chatgpt utbildning 80, ai föreläsning 80.
+// Gräns mot guiden: sidan äger BOKNINGSINTENTEN (boka föreläsare, workshop,
+// verktygsutbildning), guiden äger frågan hur en utbildning ska läggas upp. De länkar
+// varandra. Ingen länk till aiakademien.se (oberoende jämförelse, egen affär).
+// Samma mönster och stilar som /ai-konsult (kopierade hit; det här är den andra
+// landningssidan – bryt ut till en delad komponent när en tredje kommer).
+// Copy = Douglas granskar (flaggade sakpåståenden står i PR:en).
+import Layout from '../layouts/Layout.astro';
+import ServicesHero from '../components/ServicesHero.astro';
+import FAQ from '../components/FAQ.astro';
+import ContactCta from '../components/ContactCta.astro';
+import Footer from '../components/Footer.astro';
+import Arrow from '../components/Arrow.astro';
+import * as Copy from '../content/sv/sidor/ai-utbildning.md';
+import { canonicalUrl, faqPage, ORG_ID } from '../lib/site';
+
+const TITLE = 'AI-utbildning för företag – föreläsning och workshop';
+const DESCRIPTION =
+  'AI-utbildning för företag: föreläsning, workshop och utbildning i Copilot och ChatGPT, utifrån era arbetsuppgifter. Första föreläsningen är kostnadsfri.';
+
+// Frågorna är byggda för att citeras i AI-svar: självständiga, kompletta svar.
+const FAQS = [
+  {
+    q: 'Hur lång är en AI-föreläsning?',
+    a: 'En AI-föreläsning hos AI Partner är en till två timmar lång. Det räcker för att ge ledning och medarbetare en gemensam bild. En workshop, där deltagarna tränar på sina arbetsuppgifter, tar en halv till en hel dag per team.',
+  },
+  {
+    q: 'Vad är skillnaden mellan en AI-föreläsning och en AI-workshop?',
+    a: 'I en föreläsning lyssnar deltagarna och ställer frågor, och får kunskap om vad AI klarar och inte klarar. I en workshop arbetar deltagarna med sina egna arbetsuppgifter och övar på arbetssätt som de kan fortsätta använda efteråt.',
+  },
+  {
+    q: 'Passar föreläsningen ledningsgruppen eller hela företaget?',
+    a: 'Båda. För en ledningsgrupp ligger tyngden på beslut, som var AI lönar sig, vilka risker som finns och vad reglerna kräver. För hela företaget handlar den mer om vardagen, till exempel vad verktygen klarar och vad som inte ska delas med dem. Berätta när ni bokar vilka som ska delta, så anpassar vi innehållet.',
+  },
+  {
+    q: 'Vad behöver vi förbereda inför en AI-föreläsning?',
+    a: 'Inför en föreläsning behöver vi veta vilka som deltar, vilka AI-verktyg ni använder i dag och vilka arbetsuppgifter som tar mest tid. Inför en workshop väljer vi tillsammans ut verkliga arbetsuppgifter för varje team att träna på.',
+  },
+  {
+    q: 'Hur bokar vi en AI-föreläsning?',
+    a: 'Skriv till oss via kontaktsidan och berätta kort om företaget och vilka som ska delta. Vi återkommer med förslag på upplägg och tid. Den första föreläsningen är kostnadsfri.',
+  },
+];
+
+const pageUrl = canonicalUrl('/ai-utbildning');
+const service = {
+  '@type': 'Service',
+  '@id': `${pageUrl}#service`,
+  name: 'AI-utbildning för företag',
+  serviceType: 'AI-utbildning',
+  description: DESCRIPTION,
+  url: pageUrl,
+  provider: { '@id': ORG_ID },
+  areaServed: { '@type': 'Country', name: 'Sverige' },
+};
+
+const toc = Copy.getHeadings().filter((h) => h.depth === 2);
+---
+
+<Layout
+  title={TITLE}
+  description={DESCRIPTION}
+  breadcrumb={[{ name: 'AI-utbildning' }]}
+  mainEntity={service['@id']}
+  schema={[service, faqPage(pageUrl, FAQS)]}
+>
+  <ServicesHero
+    title="AI-utbildning för företag"
+    lead="Boka en AI-föreläsning, en workshop eller löpande utbildning som utgår från era arbetsuppgifter. Föreläsaren kommer från teamet som bygger AI-agenter och automationer. Den första föreläsningen är kostnadsfri."
+  />
+
+  <main class="lp">
+    <div class="container">
+      <div class="lp__grid">
+        <article class="lp__body">
+          <Copy.Content />
+        </article>
+
+        <aside class="lp__aside">
+          {toc.length > 1 && (
+            <nav class="lp__toc" aria-labelledby="toc-title">
+              <p id="toc-title" class="lp__aside-h">På den här sidan</p>
+              <ol>
+                {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+              </ol>
+            </nav>
+          )}
+          <div class="lp__cta">
+            <p class="lp__aside-h">Börja med en kostnadsfri föreläsning</p>
+            <p>Vi håller den första föreläsningen utan kostnad, på plats i Stockholmsområdet eller digitalt.</p>
+            <a class="btn btn-glass" href="/kontakt">Boka föreläsning <Arrow class="arrow" /></a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <FAQ heading="Vanliga frågor om AI-utbildning och föreläsning" items={FAQS} beforeFooter={false} />
+  <ContactCta />
+  <Footer />
+</Layout>
+
+<style>
+  /* Samma mått och stilar som artikelmallen (pages/kunskapsbank/[slug].astro), med
+     prefixet lp__ (landing page). Ändras det ena – ändra det andra. */
+  .lp {
+    padding: clamp(64px, 8vw, 110px) 0 clamp(64px, 8vw, 110px);
+  }
+  .container {
+    max-width: var(--maxw-content);
+    margin-inline: auto;
+    padding-inline: var(--space-5);
+  }
+  .lp__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 360px);
+    gap: clamp(48px, 7vw, 120px);
+    align-items: start;
+  }
+  .lp__aside {
+    position: sticky;
+    top: 104px;
+    display: grid;
+    gap: var(--space-8);
+  }
+  .lp__aside-h {
+    margin: 0 0 var(--space-4);
+    font-stretch: 75%;
+    font-size: var(--fs-body);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--fg-1);
+  }
+  .lp__toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 var(--space-4);
+    border-left: 1px solid var(--border);
+    display: grid;
+    gap: var(--space-4);
+  }
+  .lp__toc a {
+    display: block;
+    font-size: var(--fs-body);
+    line-height: 1.4;
+    color: var(--fg-3);
+    text-decoration: none;
+    transition: color var(--dur-fast) var(--ease);
+  }
+  .lp__toc a:hover,
+  .lp__toc a.is-current { color: var(--fg-1); }
+  .lp__cta {
+    padding: var(--space-5);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: var(--bg-raised);
+  }
+  .lp__cta p:not(.lp__aside-h) {
+    margin: 0 0 var(--space-5);
+    font-size: var(--fs-body);
+    line-height: 1.6;
+    color: var(--fg-3);
+  }
+  .lp__body {
+    min-width: 0;
+    font-size: var(--fs-lead);
+    line-height: var(--lh-body);
+    color: var(--fg-2);
+  }
+  .lp__body :global(p),
+  .lp__body :global(ul),
+  .lp__body :global(ol) { margin: 0 0 1.5em; }
+  .lp__body :global(h2) {
+    margin: 2.6em 0 0.75em;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: clamp(26px, 2.8vw, 38px);
+    line-height: var(--lh-heading);
+    letter-spacing: var(--tracking-display);
+    color: var(--fg-1);
+    scroll-margin-top: 110px;
+  }
+  .lp__body :global(h2:first-child) { margin-top: 0; }
+  .lp__body :global(h3) {
+    margin: 2em 0 0.6em;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: clamp(20px, 1.8vw, 24px);
+    line-height: 1.25;
+    color: var(--fg-1);
+    scroll-margin-top: 110px;
+  }
+  .lp__body :global(strong) { color: var(--fg-1); font-weight: 600; }
+  .lp__body :global(a) {
+    color: var(--fg-1);
+    text-decoration: underline;
+    text-decoration-color: hsl(var(--arc-hue) calc(var(--arc-sat) * 90%) 70% / 0.7);
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+    transition: text-decoration-color var(--dur-fast) var(--ease);
+  }
+  .lp__body :global(a:hover) { text-decoration-color: currentColor; }
+  .lp__body :global(ul),
+  .lp__body :global(ol) {
+    padding-left: 1.3em;
+    font-stretch: 100%;
+  }
+  .lp__body :global(li + li) { margin-top: 0.6em; }
+  .lp__body :global(li::marker) { color: var(--fg-3); }
+  @media (max-width: 960px) {
+    .lp__grid { grid-template-columns: minmax(0, 1fr); }
+    .lp__aside { position: static; }
+    .lp__toc { display: none; }
+  }
+</style>
+
+<script>
+  // Markerar rubriken i innehållsförteckningen som man läser just nu (som artikelmallen).
+  const links = new Map(
+    Array.from(document.querySelectorAll<HTMLAnchorElement>('.lp__toc a')).map((a) => [
+      decodeURIComponent(a.hash.slice(1)),
+      a,
+    ]),
+  );
+  const heads = Array.from(document.querySelectorAll<HTMLElement>('.lp__body h2[id]'));
+  if (links.size && heads.length && 'IntersectionObserver' in window) {
+    let current: HTMLAnchorElement | undefined;
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          current?.classList.remove('is-current');
+          current = links.get(e.target.id);
+          current?.classList.add('is-current');
+        }
+      },
+      { rootMargin: '-110px 0px -65% 0px' },
+    );
+    heads.forEach((h) => io.observe(h));
+    document.addEventListener('astro:before-swap', () => io.disconnect(), { once: true });
+  }
+</script>

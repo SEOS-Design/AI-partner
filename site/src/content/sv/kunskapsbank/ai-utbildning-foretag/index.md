@@ -66,7 +66,7 @@ Valet mellan föreläsning, workshop och löpande utbildning beror på var ni st
 
 En föreläsning ensam förändrar sällan arbetssätt. Den är startpunkten som gör resten möjlig – inte lösningen. Omvänt fungerar en workshop dåligt om ledningen inte har en gemensam bild av varför företaget satsar på AI.
 
-Vår ingång är enkel: vi kommer gärna ut och håller en föreläsning hos er, kostnadsfritt. Den ger er en gemensam grund och oss en bild av var utbildning – eller automation – gör störst skillnad hos just er.
+Vår ingång är enkel: vi kommer gärna ut och håller en föreläsning hos er, kostnadsfritt. Den ger er en gemensam grund och oss en bild av var utbildning – eller automation – gör störst skillnad hos just er. Upplägg, format och bokning står på sidan [AI-utbildning för företag](/ai-utbildning).
 
 ## Vad kostar AI-utbildning för företag?
 

@@ -32,7 +32,7 @@ Genom hela kedjan gäller samma princip: AI ger tempo och skala, men människan 
 - **AI-agenter per avdelning.** Namngivna agenter för kundtjänst, sälj och offert, marknad, onboarding och intern administration – till exempel en kundtjänst-agent som svarar dygnet runt ur ert eget material, eller en onboarding-assistent som svarar nya kollegor med källa i era egna dokument. [Se agenterna per avdelning](/tjanster).
 - **Processautomation (RPA).** Repetitiva flöden mellan system – inmatning, överföringar, sammanställningar – som körs automatiskt i stället för manuellt. [Läs mer om RPA](/kunskapsbank/vad-ar-rpa).
 - **AI-assistent på egen data (RAG).** En assistent som svarar utifrån era egna dokument, avtal och rutiner – inte utifrån internet. Er data stannar hos er, med avtal och EU-hosting. [Så fungerar en intern AI-assistent](/kunskapsbank/ai-pa-egen-data).
-- **AI-utbildning och föreläsning.** Vi kommer ut och kör föreläsningar och workshops som ger teamet en gemensam grund. [Så lär ni teamet använda AI](/kunskapsbank/ai-utbildning-foretag).
+- **AI-utbildning och föreläsning.** Vi kommer ut och kör föreläsningar och workshops som ger teamet en gemensam grund. [Så lär ni teamet använda AI](/kunskapsbank/ai-utbildning-foretag). [Se upplägg och boka AI-utbildning](/ai-utbildning).
 - **AI-policy och stöd kring AI-förordningen.** Hjälp att ta fram interna riktlinjer och förstå vad regelverket kräver av just er. [Vad gäller i AI-förordningen](/kunskapsbank/ai-forordningen).
 
 ## Vad kostar en AI-konsult?

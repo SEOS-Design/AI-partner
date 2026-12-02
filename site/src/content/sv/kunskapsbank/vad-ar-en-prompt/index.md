@@ -4,9 +4,10 @@ description: "En prompt är instruktionen du ger en AI. Vad prompt betyder på s
 h1: "Vad är en prompt – och hur promptar man bra?"
 category: ai-grunder
 publishedAt: 2026-08-04
+updatedAt: 2026-12-02
 ---
 
-En prompt är instruktionen du ger en AI – frågan, uppdraget och sammanhanget som styr vad den svarar. Skriver du en mening i ChatGPT, Claude eller Gemini har du skrivit en prompt. Kvaliteten på svaret avgörs till stor del av kvaliteten på den instruktionen.
+En prompt är instruktionen du ger en AI – frågan, uppdraget och sammanhanget som styr vad den svarar. Ordet prompt betyder uppmaning eller instruktion, och att prompta betyder att skriva sådana instruktioner till en AI. Skriver du en mening i ChatGPT, Claude eller Gemini har du skrivit en prompt. Kvaliteten på svaret avgörs till stor del av kvaliteten på den instruktionen.
 
 Här skiljer sig vår syn från de flesta guider i ämnet: en bra prompt är inte ett trick att memorera. Det är att ge AI:n samma kontext du skulle ge en ny kollega som fick uppgiften första dagen på jobbet. Den som kan förklara ett uppdrag för en människa kan lära sig prompta bra – resten är vana.
 

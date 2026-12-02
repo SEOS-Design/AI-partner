@@ -1,14 +1,19 @@
 ---
-title: "Vad är AI – och vad betyder AI? Förklarat utan hajp"
-description: "Vad är AI egentligen? En rak förklaring utan hype – vad AI är, hur det fungerar och vad det faktiskt betyder för dig som driver företag i Sverige."
-h1: "Vad är AI – och vad betyder det för ditt företag?"
+title: "Vad betyder AI? Vad AI är och hur det fungerar – utan hajp"
+description: "AI betyder artificiell intelligens. En rak förklaring utan hajp: vad AI är, hur det fungerar och vad det betyder för dig som driver företag i Sverige."
+h1: "Vad betyder AI – och vad är AI egentligen?"
 category: ai-grunder
 publishedAt: 2026-08-04
+updatedAt: 2026-12-02
 ---
 
-AI är system som drar slutsatser ur data och utför uppgifter som annars kräver mänskligt tänkande – som att svara på frågor, sortera information eller föreslå nästa steg. Så enkelt kan det sammanfattas, och så komplicerat behöver det inte vara.
+AI betyder artificiell intelligens: system som drar slutsatser ur data och utför uppgifter som annars kräver mänskligt tänkande – som att svara på frågor, sortera information eller föreslå nästa steg. Så enkelt kan det sammanfattas, och så komplicerat behöver det inte vara.
 
 Det mesta som skrivs om AI är antingen encyklopediskt eller överhettat. Den här guiden är ingetdera. Vi förklarar vad AI faktiskt är, hur det fungerar och – viktigast – vad det betyder i praktiken för ett svenskt företag. Utan hajp, utan domedagsscenarier och utan att låtsas att tekniken är magi.
+
+## Vad betyder AI – och vad står det för?
+
+AI betyder artificiell intelligens – på engelska artificial intelligence. Begreppet syftar på maskiner och program som utför uppgifter vilka normalt kräver mänsklig intelligens – att tolka språk, känna igen mönster, dra slutsatser och fatta beslut. På svenska används "AI" och "artificiell intelligens" synonymt, och den engelska förkortningen är den etablerade även i svensk text.
 
 ## Vad är AI?
 
@@ -21,10 +26,6 @@ Den definitionen är inte vår egen. EU:s AI-förordning definierar ett AI-syste
 - **Det kan anpassa sig** – vissa system fortsätter förbättras efter att de tagits i drift.
 
 Du använder redan AI varje dag, förmodligen utan att tänka på det: spamfiltret i mejlen, produktrekommendationer i webbutiker, röstassistenten i telefonen, ansiktsigenkänningen som låser upp mobilen och navigeringen som räknar om rutten när det är kö. Inget av det kallades "AI" i marknadsföringen när det kom. Det bara fungerade.
-
-## Vad betyder AI – och vad står det för?
-
-AI betyder artificiell intelligens – på engelska artificial intelligence. Begreppet syftar på maskiner och program som utför uppgifter vilka normalt kräver mänsklig intelligens – att tolka språk, känna igen mönster, dra slutsatser och fatta beslut. På svenska används "AI" och "artificiell intelligens" synonymt, och den engelska förkortningen är den etablerade även i svensk text.
 
 ## AI, maskininlärning, generativ AI och AI-agenter – vad är skillnaden?
 

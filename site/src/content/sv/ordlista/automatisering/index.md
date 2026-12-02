@@ -7,7 +7,7 @@ h1: "Vad är automatisering?"
 definition: "Automatisering är att låta teknik utföra arbetsuppgifter som människor annars gör för hand. I kontorsarbete spänner det från enkla regler till AI-agenter som själva väljer nästa steg."
 group: automation
 guide: vad-ar-rpa
-related: [processautomation, arbetsflode, digitalisering]
+related: [processautomation, arbetsflode, digitalisering, digital-medarbetare]
 publishedAt: 2026-11-13
 ---
 

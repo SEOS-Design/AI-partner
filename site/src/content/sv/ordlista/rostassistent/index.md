@@ -7,7 +7,7 @@ h1: "Vad är en röstassistent?"
 definition: "En röstassistent är ett AI-system som tolkar talat språk och svarar med syntetiskt tal. I kundtjänst kallas den ofta röstbot eller voicebot och tar emot samtal i telefon."
 group: ai-teknik
 guide: ai-assistent
-related: [taligenkanning, arendehanteringssystem]
+related: [taligenkanning, arendehanteringssystem, text-till-tal]
 publishedAt: 2026-11-13
 ---
 

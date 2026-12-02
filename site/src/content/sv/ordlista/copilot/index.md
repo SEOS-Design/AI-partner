@@ -7,7 +7,7 @@ h1: "Vad är Copilot?"
 definition: "Copilot är Microsofts samlingsnamn för flera AI-assistenter. Namnet används för en chatt, för AI-hjälpen i kontorsprogrammen och för ett verktyg som hjälper programmerare."
 group: verktyg
 guide: ai-assistent
-related: [gemini, power-automate]
+related: [gemini, power-automate, copilot-studio, mistral-ai]
 publishedAt: 2026-11-13
 ---
 

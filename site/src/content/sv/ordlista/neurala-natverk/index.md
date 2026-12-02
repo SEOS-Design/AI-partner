@@ -7,7 +7,7 @@ h1: "Vad är neurala nätverk?"
 definition: "Neurala nätverk är datormodeller som lär sig mönster ur exempel genom att justera kopplingarna mellan många enkla beräkningsenheter. De är grunden för dagens språkmodeller och bildanalys."
 group: ai-teknik
 guide: maskininlarning
-related: [datorseende, taligenkanning, token]
+related: [datorseende, taligenkanning, token, djupinlarning]
 publishedAt: 2026-11-13
 ---
 

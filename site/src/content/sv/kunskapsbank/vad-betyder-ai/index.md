@@ -1,19 +1,19 @@
 ---
-title: "Vad betyder AI? Vad AI är och hur det fungerar – utan hajp"
-description: "AI betyder artificiell intelligens. En rak förklaring utan hajp: vad AI är, hur det fungerar och vad det betyder för dig som driver företag i Sverige."
-h1: "Vad betyder AI – och vad är AI egentligen?"
+title: "Vad betyder AI? Så fungerar artificiell intelligens"
+description: "AI betyder artificiell intelligens. Här förklarar vi vad AI är, hur det fungerar och vad det innebär för dig som driver företag i Sverige."
+h1: "Vad betyder AI och vad är AI?"
 category: ai-grunder
 publishedAt: 2026-08-04
 updatedAt: 2026-12-02
 ---
 
-AI betyder artificiell intelligens: system som drar slutsatser ur data och utför uppgifter som annars kräver mänskligt tänkande – som att svara på frågor, sortera information eller föreslå nästa steg. Så enkelt kan det sammanfattas, och så komplicerat behöver det inte vara.
+AI betyder artificiell intelligens. Det är system som drar slutsatser ur data och utför uppgifter som annars kräver mänskligt tänkande, till exempel att svara på frågor, sortera information eller föreslå nästa steg. Så enkelt kan det sammanfattas, och så komplicerat behöver det inte vara.
 
 Det mesta som skrivs om AI är antingen encyklopediskt eller överhettat. Den här guiden är ingetdera. Vi förklarar vad AI faktiskt är, hur det fungerar och – viktigast – vad det betyder i praktiken för ett svenskt företag. Utan hajp, utan domedagsscenarier och utan att låtsas att tekniken är magi.
 
 ## Vad betyder AI – och vad står det för?
 
-AI betyder artificiell intelligens – på engelska artificial intelligence. Begreppet syftar på maskiner och program som utför uppgifter vilka normalt kräver mänsklig intelligens – att tolka språk, känna igen mönster, dra slutsatser och fatta beslut. På svenska används "AI" och "artificiell intelligens" synonymt, och den engelska förkortningen är den etablerade även i svensk text.
+Förkortningen AI står för artificiell intelligens, på engelska artificial intelligence. Begreppet syftar på maskiner och program som utför uppgifter vilka normalt kräver mänsklig intelligens – att tolka språk, känna igen mönster, dra slutsatser och fatta beslut. På svenska används "AI" och "artificiell intelligens" synonymt, och den engelska förkortningen är den etablerade även i svensk text.
 
 ## Vad är AI?
 

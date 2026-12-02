@@ -40,19 +40,19 @@ Testa på ett urval verkliga ärenden, också de besvärliga. Skriv ner resultat
 
 ## Vad ska leverantören visa i ett PoC för en AI-assistent?
 
-Be leverantören köra testet på era egna dokument och era egna frågor, inte på förberedda exempel. En demonstration visar vad tekniken kan när allt är tillrättalagt. Ett PoC ska visa vad den gör med ert material.
+Be leverantören köra testet på era egna dokument och frågor, inte på förberedda exempel. En demonstration visar vad tekniken kan när allt är tillrättalagt. Ett PoC ska visa vad den gör med ert material.
 
-Fem saker bör gå att se innan ni fattar beslut:
+Det här bör leverantören kunna visa innan ni fattar beslut:
 
 - **Svar med källa.** Varje svar ska peka ut dokumentet och stycket det bygger på, så att en människa kan kontrollera det.
 - **Vad som händer när svaret saknas.** Ställ frågor som materialet inte besvarar. Assistenten ska säga att den inte vet, inte gissa.
-- **Behörigheter.** En användare ska bara få svar ur dokument som hon eller han redan har rätt att läsa. Testa med två konton med olika åtkomst.
+- **Behörigheter.** Användare ska bara få svar ur dokument som de redan har rätt att läsa. Testa med två konton med olika åtkomst.
 - **Era svåra fall.** Ta med inaktuella versioner, dokument som säger emot varandra, tabeller och inskannade sidor.
-- **Mätt träffsäkerhet.** Bestäm i förväg ett antal frågor med kända rätta svar, och låt någon hos er som kan ämnet bedöma svaren.
+- **Mätt träffsäkerhet.** Bestäm i förväg ett antal frågor där ni vet det rätta svaret, och låt någon hos er som kan ämnet bedöma svaren.
 
-Fråga också var uppgifterna behandlas och vad lösningen kostar i drift. Det avgör om den går att använda efter testet.
+Fråga också var era data behandlas och vad lösningen kostar i drift. Det avgör om den går att använda efter testet.
 
-Ni undviker att utvärdera en demonstration genom att själva välja frågorna och dokumenten och bestämma gränsen för godkänt innan testet börjar. Hur en assistent på eget material fungerar går vi igenom i guiden om [AI på egen data](/kunskapsbank/ai-pa-egen-data).
+Välj frågorna och dokumenten själva och bestäm gränsen för godkänt innan testet börjar. Då utvärderar ni lösningen och inte en demonstration. Hur en assistent på eget material fungerar går vi igenom i guiden om [AI på egen data](/kunskapsbank/ai-pa-egen-data).
 
 ## När är ett PoC värt besväret för ett litet företag?
 

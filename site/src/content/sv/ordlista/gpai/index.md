@@ -7,7 +7,7 @@ h1: "Vad är GPAI – AI-modeller för allmänna ändamål?"
 definition: "GPAI är AI-förordningens term för AI-modeller för allmänna ändamål, det vill säga modeller som kan utföra många olika uppgifter och byggas in i andra system, till exempel stora språkmodeller."
 group: regler-sakerhet
 guide: ai-forordningen
-related: [ai-kunnighet, token]
+related: [ai-kunnighet, token, deepfake]
 publishedAt: 2026-11-13
 ---
 

@@ -7,7 +7,7 @@ h1: "Vad är processautomation?"
 definition: "Processautomation är att automatisera en hel arbetsprocess från början till slut, så att stegen utförs och lämnas över mellan system och personer utan manuellt arbete däremellan."
 group: automation
 guide: processkartlaggning
-related: [automatisering, arbetsflode, ipaas]
+related: [automatisering, arbetsflode, ipaas, intelligent-automation]
 publishedAt: 2026-11-13
 ---
 
